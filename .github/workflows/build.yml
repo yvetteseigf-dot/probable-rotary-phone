@@ -34,7 +34,7 @@ jobs:
         run: |
           set -euo pipefail
 
-          ZIP_FILE="Quick_hdjd6467_NO_BUNDLED_ONNX.zip"
+          ZIP_FILE="Quick_hdjd6467_FIXED_ONNX_VECTOR.zip"
 
           echo "Repository files:"
           ls -lah
